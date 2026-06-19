@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/telemetric/telemetric/internal/rps"
+	"github.com/zzzigrok/telemetric/internal/rps"
 )
 
 // TestMetricsEngine_TickComputesGCDelta проверяет, что metricsEngine корректно

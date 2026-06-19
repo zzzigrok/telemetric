@@ -31,7 +31,7 @@ import (
         "github.com/mymmrac/telego"
         tu "github.com/mymmrac/telego/telegoutil"
 
-        tm "github.com/telemetric/telemetric"
+        tm "github.com/zzzigrok/telemetric"
 )
 
 // Adapter — адаптер TeleMetric под фреймворк telego.

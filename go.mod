@@ -1,9 +1,9 @@
-// Module github.com/telemetric/telemetric — встроенный модуль мониторинга для Telegram-ботов.
+// Module github.com/zzzigrok/telemetric — встроенный модуль мониторинга для Telegram-ботов.
 //
 // Ядро библиотеки имеет нулевые внешние зависимости — только стандартная библиотека Go.
 // Адаптеры под go-telegram-bot-api и telego вынесены в подпакеты adapters/, поэтому
 // пользователи, которым не нужен конкретный фреймворк, не тянут его зависимости.
-module github.com/telemetric/telemetric
+module github.com/zzzigrok/telemetric
 
 go 1.24.3
 

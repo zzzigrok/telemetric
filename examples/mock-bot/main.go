@@ -26,7 +26,7 @@ import (
         "syscall"
         "time"
 
-        tm "github.com/telemetric/telemetric"
+        tm "github.com/zzzigrok/telemetric"
 )
 
 const (

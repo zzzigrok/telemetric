@@ -31,7 +31,7 @@ import (
 
         tg "github.com/go-telegram-bot-api/telegram-bot-api/v5"
 
-        tm "github.com/telemetric/telemetric"
+        tm "github.com/zzzigrok/telemetric"
 )
 
 // Adapter — адаптер TeleMetric под go-telegram-bot-api v5.

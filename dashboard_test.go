@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/telemetric/telemetric/internal/debounce"
+	"github.com/zzzigrok/telemetric/internal/debounce"
 )
 
 // === Тесты рендеринга дашборда ===

@@ -63,12 +63,12 @@ TeleMetric состоит из трёх ключевых слоёв:
 
 ```
 ┌────────────────────────────────────────────────────────────────────┐
-│  Telegram API / Входящий Update                                     │
+│  Telegram API / Входящий Update                                    │
 └────────────────┬───────────────────────────────────────────────────┘
                  │
                  ▼
 ┌────────────────────────────────────┐    ┌──────────────────────────┐
-│  Middleware / Interceptor          │───▶│  Core State              │
+│  Middleware / Interceptor          │──▶ │  Core State              │
 │  • Замер latency (time.Now())      │    │  (Metrics Engine)        │
 │  • RPS ring buffer (60 slots)      │    │  • atomic counters       │
 │  • Счётчики updates/errors/panics  │    │  • RWMutex для snapshot  │
@@ -111,7 +111,7 @@ TeleMetric состоит из трёх ключевых слоёв:
 ## 📦 Установка
 
 ```bash
-go get github.com/telemetric/telemetric
+go get github.com/zzzigrok/telemetric
 ```
 
 Минимальные требования:
@@ -134,8 +134,8 @@ import (
 
     tg "github.com/go-telegram-bot-api/telegram-bot-api/v5"
 
-    tm "github.com/telemetric/telemetric"
-    "github.com/telemetric/telemetric/adapters/tgbotapi"
+    tm "github.com/zzzigrok/telemetric"
+    "github.com/zzzigrok/telemetric/adapters/tgbotapi"
 )
 
 func main() {
@@ -267,7 +267,7 @@ TeleMetric ядро не зависит от Telegram-фреймворка. По
 ```go
 import (
     tg "github.com/go-telegram-bot-api/telegram-bot-api/v5"
-    "github.com/telemetric/telemetric/adapters/tgbotapi"
+    "github.com/zzzigrok/telemetric/adapters/tgbotapi"
 )
 
 adapter := tgbotapi.NewAdapter(bot, tmc)
@@ -279,7 +279,7 @@ adapter.SetHandlerFunc(myHandler)
 ```go
 import (
     "github.com/mymmrac/telego"
-    "github.com/telemetric/telemetric/adapters/telego"
+    "github.com/zzzigrok/telemetric/adapters/telego"
 )
 
 adapter := telego.NewAdapter(bot, tmc)

@@ -8,7 +8,7 @@ import (
         "testing"
         "time"
 
-        "github.com/telemetric/telemetric/internal/rps"
+        "github.com/zzzigrok/telemetric/internal/rps"
 )
 
 // === Unit-тесты EMA ===

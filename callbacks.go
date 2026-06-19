@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/telemetric/telemetric/internal/debounce"
+	"github.com/zzzigrok/telemetric/internal/debounce"
 )
 
 // CallbackHandler — обработчик нажатий на inline-кнопки дашборда.

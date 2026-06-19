@@ -6,7 +6,7 @@ import (
 	"runtime/metrics"
 	"time"
 
-	"github.com/telemetric/telemetric/internal/rps"
+	"github.com/zzzigrok/telemetric/internal/rps"
 )
 
 // Ключи runtime/metrics, которые библиотека сэмплирует каждую секунду.

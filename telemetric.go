@@ -5,8 +5,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/telemetric/telemetric/internal/debounce"
-	"github.com/telemetric/telemetric/internal/rps"
+	"github.com/zzzigrok/telemetric/internal/debounce"
+	"github.com/zzzigrok/telemetric/internal/rps"
 )
 
 // TeleMetric — основной тип библиотеки, агрегирующий все подсистемы.
