@@ -458,8 +458,6 @@ go test -bench=. -benchmem -benchtime=2s -run='^$' .
 
 ## 🔍 Верификация
 
-Полный отчёт о тестировании, верификации и дебаге — в [VERIFICATION.md](VERIFICATION.md).
-
 Краткие результаты:
 
 | Проверка | Результат |
