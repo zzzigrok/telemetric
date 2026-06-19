@@ -198,7 +198,7 @@ func renderRPSCurve(buf [60]uint64) string {
 		b.WriteString("└────────────────────────────────────────────────────────────┘\n")
 		b.WriteString(" (нет данных)\n")
 		b.WriteString("</code>\n\n")
-		b.WriteString(fmt.Sprintf("Максимум: 0   Среднее: 0.00   Текущий: 0\n"))
+		b.WriteString("Максимум: 0   Среднее: 0.00   Текущий: 0\n")
 		return b.String()
 	}
 
